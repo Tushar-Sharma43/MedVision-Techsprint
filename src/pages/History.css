@@ -1,0 +1,143 @@
+/* --- CONTAINER --- */
+.history-container {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding-bottom: 60px;
+}
+
+.history-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+.history-header h1 { color: var(--primary-dark); font-size: 2.2rem; margin-bottom: 10px; }
+.history-header p { color: var(--text-muted); font-size: 1.1rem; }
+
+/* --- LOADING & EMPTY STATES --- */
+.loading-spinner {
+    width: 40px; height: 40px; border: 4px solid #e2e8f0; border-top: 4px solid var(--primary);
+    border-radius: 50%; margin: 50px auto; animation: spin 1s linear infinite;
+}
+@keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+
+.empty-state {
+    text-align: center; padding: 50px; background: white;
+    border-radius: 20px; box-shadow: var(--shadow-sm); border: 1px solid #e2e8f0;
+}
+.empty-icon { font-size: 4rem; margin-bottom: 15px; opacity: 0.5; }
+
+/* --- TREND CHART CARD --- */
+.trend-card {
+    background: white;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: var(--shadow-md);
+    border: 1px solid #e2e8f0;
+    margin-bottom: 40px;
+    background: linear-gradient(to bottom, #ffffff, #f0fdfa);
+}
+
+.trend-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.trend-header h3 { margin: 0; color: #1e293b; font-size: 1.2rem; }
+.trend-badge {
+    background: var(--primary);
+    color: white;
+    padding: 5px 12px;
+    border-radius: 50px;
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+.chart-wrapper { height: 300px; width: 100%; }
+
+/* --- HISTORY GRID --- */
+.history-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 25px;
+}
+
+/* --- PREMIUM HISTORY CARD --- */
+.history-card {
+    background: white;
+    border-radius: 20px;
+    padding: 20px;
+    border: 1px solid #f1f5f9;
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Card Header */
+.hc-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.hc-date { font-weight: 700; color: #475569; font-size: 0.95rem; }
+.hc-lang-tag {
+    background: #f1f5f9; color: #64748b;
+    padding: 4px 10px; border-radius: 6px; font-size: 0.75rem; font-weight: 600;
+    text-transform: uppercase;
+}
+
+/* Card Body */
+.hc-body {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 15px;
+    align-items: center;
+}
+
+/* Score Circle */
+.hc-score-circle {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    border: 3px solid #e2e8f0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+.hc-score-circle h1 { margin: 0; font-size: 1.4rem; line-height: 1; font-weight: 800; }
+.hc-score-circle small { font-size: 0.65rem; font-weight: 600; text-transform: uppercase; }
+
+.hc-summary h4 { margin: 0 0 5px 0; font-size: 0.9rem; color: #0f172a; }
+.hc-summary p {
+    margin: 0; font-size: 0.85rem; color: #64748b; line-height: 1.4;
+    display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;
+}
+
+/* Card Footer */
+.hc-footer {
+    background: #f8fafc;
+    margin: 0 -20px -20px -20px; /* Stretch to edges */
+    padding: 12px 20px;
+    border-top: 1px solid #f1f5f9;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.hc-label { font-size: 0.75rem; font-weight: 700; color: #94a3b8; }
+
+.hc-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.hc-tag { font-size: 0.75rem; padding: 2px 8px; border-radius: 4px; font-weight: 600; }
+.hc-tag.warning { background: #fee2e2; color: #991b1b; }
+.hc-tag.safe { background: #dcfce7; color: #166534; }
